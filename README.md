@@ -1,4 +1,40 @@
-# GitHub Neerg
+<p align="center">
+  <img src="assets/engineering-portfolio.svg" alt="Michael Anglus · Engineering Portfolio" width="100%" />
+</p>
+
+<p align="center">
+  <strong>Founder da Anglus Software · Engenharia de produtos digitais</strong><br />
+  Construção de plataformas que conectam tecnologia a operações reais.
+</p>
+
+<p align="center">
+  <a href="https://github.com/AnglusBR">GitHub & Contribuições</a> •
+  <a href="https://github.com/AnglusBR/michel-anglus">Portfólio técnico</a> •
+  <a href="https://anglus.com.br">Anglus Software</a> •
+  <a href="reports/dashboard.md">Painel de atividade</a>
+</p>
+
+## Ecossistema em foco
+
+| Produto / projeto | O que resolve | Explore |
+| :-- | :-- | :-- |
+| **ChatNic** | Plataforma de atendimento, automação e gestão de conversas. | [Site comercial](https://chatnic.com.br) |
+| **GPS Safe** | Rastreamento de veículos, telemetria, gestão de frotas, alertas e relatórios. | [Plataforma](https://gpssafe.com.br) |
+| **GPS Safe — Embarque** | Controle corporativo de embarques, QR Code, RFID e registros operacionais. | [Embarque corporativo](https://bus.gpssafe.com.br) · [Descrição pública](https://gpssafe.com.br/) |
+| **NEERG** | Monitor público de engenharia: coleta via API, testes, relatórios automatizados e atualização determinística. | [Código](src/github_neerg) · [Histórico CI](https://github.com/AnglusBR/github-neerg/actions) |
+
+## Áreas de atuação
+
+**Produto digital** · SaaS, e-commerce, atendimento e automação  
+**Engenharia** · arquitetura, APIs, backend, frontend e mobile  
+**Infraestrutura** · cloud, Linux, containers, integração e operação  
+**Sistemas conectados** · telemetria, geolocalização, hardware e segurança
+
+Essas áreas são apresentadas no [portfólio público de Michael Anglus](https://github.com/AnglusBR/michel-anglus). As soluções listadas acima têm páginas públicas; as métricas abaixo são observações da API pública do GitHub, não uma medida de toda a operação.
+
+---
+
+# Engineering Activity | NEERG
 
 Monitor de engenharia que transforma eventos públicos reais do GitHub em relatórios diários e semanais verificáveis.
 

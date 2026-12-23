@@ -83,6 +83,10 @@ def render_markdown(daily: dict | None, weekly: dict | None) -> str:
     rows = [
         "# Atividade de engenharia | ANGLUS",
         "",
+        "[![Portfólio de engenharia ANGLUS](../assets/engineering-portfolio.svg)](../README.md)",
+        "",
+        "[Explore o portfólio e as soluções](../README.md)",
+        "",
         "![Painel de atividade pública](activity-dashboard.svg)",
         "",
         "[![Status da automação (bot)](https://github.com/AnglusBR/github-neerg/actions/workflows/engineering-monitor.yml/badge.svg)](https://github.com/AnglusBR/github-neerg/actions/workflows/engineering-monitor.yml)",
