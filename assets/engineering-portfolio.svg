@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="426" viewBox="0 0 960 426" role="img" aria-labelledby="t d">
+<title id="t">Michael Anglus · Engineering Portfolio</title>
+<desc id="d">Portfólio da Anglus Software: plataformas, automação, nuvem, integrações, mobilidade e engenharia de software.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070d19"/><stop offset="1" stop-color="#101e39"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#3f82ff"/><stop offset="1" stop-color="#57dcf5"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#164a9a" stop-opacity=".7"/><stop offset="1" stop-color="#164a9a" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#6889ad" stroke-opacity=".1"/></pattern>
+</defs>
+<rect width="960" height="426" rx="22" fill="url(#bg)"/>
+<rect width="960" height="426" rx="22" fill="url(#grid)"/>
+<ellipse cx="745" cy="122" rx="270" ry="170" fill="url(#glow)"/>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif">
+  <rect x="38" y="31" width="10" height="10" rx="3" fill="#58dcf5"/>
+  <text x="59" y="40" fill="#91b9ff" font-size="13" letter-spacing="2.4" font-weight="700">ANGLUS SOFTWARE / ENGINEERING PORTFOLIO</text>
+  <text x="37" y="102" fill="#f7fbff" font-size="49" font-weight="800">MICHAEL ANGLUS</text>
+  <text x="39" y="145" fill="url(#accent)" font-size="28" font-weight="750">BUILT FOR REAL OPERATIONS.</text>
+  <text x="40" y="181" fill="#b7c6dd" font-size="16">Founder · Software · SaaS · IA · APIs · Cloud · Mobile</text>
+  <text x="40" y="209" fill="#8ca4c6" font-size="14">Da arquitetura à operação: produtos, automação e infraestrutura.</text>
+
+  <g transform="translate(732 77)" fill="none">
+    <path d="M0 48L92 0l92 48-92 48Z" stroke="#3678d9" stroke-width="2" fill="#15356b" fill-opacity=".35"/>
+    <path d="M0 48v39l92 48 92-48V48M92 96v39" stroke="#3678d9" stroke-width="2"/>
+    <path d="M0 87v39l92 48 92-48V87M92 135v39" stroke="#1d447e" stroke-width="2"/>
+    <path d="M52 47l40-21 40 21-40 21Z" fill="#57dcf5" stroke="#90e7ff" stroke-width="2"/>
+    <path d="M52 47v17l40 21 40-21V47M92 68v17" stroke="#80e4ff" stroke-width="2"/>
+    <circle cx="0" cy="48" r="3" fill="#58dcf5"/>
+    <circle cx="184" cy="48" r="3" fill="#58dcf5"/>
+    <circle cx="92" cy="174" r="3" fill="#58dcf5"/>
+  </g>
+
+  <path d="M38 245H922" stroke="#324661"/>
+  <g>
+    <rect x="38" y="266" width="282" height="111" rx="12" fill="#10223d" stroke="#2f4870"/>
+    <rect x="38" y="266" width="4" height="111" rx="2" fill="#52baff"/>
+    <text x="57" y="291" fill="#79b9ff" font-size="11" letter-spacing="1.5" font-weight="750">01 / CUSTOMER EXPERIENCE</text>
+    <text x="57" y="327" fill="#f0f6ff" font-size="24" font-weight="750">ChatNic</text>
+    <text x="57" y="351" fill="#afc4e0" font-size="13">Atendimento e automação</text>
+  </g>
+  <g>
+    <rect x="339" y="266" width="282" height="111" rx="12" fill="#10223d" stroke="#2f4870"/>
+    <rect x="339" y="266" width="4" height="111" rx="2" fill="#55dfae"/>
+    <text x="358" y="291" fill="#7fe5bf" font-size="11" letter-spacing="1.5" font-weight="750">02 / MOBILITY &amp; TELEMETRY</text>
+    <text x="358" y="327" fill="#f0f6ff" font-size="24" font-weight="750">GPS Safe</text>
+    <text x="358" y="351" fill="#afc4e0" font-size="13">Frotas e embarque corporativo</text>
+  </g>
+  <g>
+    <rect x="640" y="266" width="282" height="111" rx="12" fill="#10223d" stroke="#2f4870"/>
+    <rect x="640" y="266" width="4" height="111" rx="2" fill="#b69bff"/>
+    <text x="659" y="291" fill="#bcaaff" font-size="11" letter-spacing="1.5" font-weight="750">03 / ENGINEERING &amp; CI</text>
+    <text x="659" y="327" fill="#f0f6ff" font-size="24" font-weight="750">NEERG</text>
+    <text x="659" y="351" fill="#afc4e0" font-size="13">Monitor de atividade verificável</text>
+  </g>
+  <text x="40" y="405" fill="#8299ba" font-size="12" letter-spacing="1.2">PRODUCTS · ENGINEERING · EVIDENCE</text>
+  <text x="920" y="405" text-anchor="end" fill="#8ca4c6" font-size="12">GITHUB.COM/ANGLUSBR</text>
+</g>
+</svg>

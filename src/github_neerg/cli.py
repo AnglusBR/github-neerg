@@ -10,6 +10,7 @@ from zoneinfo import ZoneInfo
 
 from .activity import fetch_public_events
 from .ai import review_with_github_models
+from .dashboard import write_dashboard
 from .report import fallback_review, render_report
 
 
@@ -68,6 +69,7 @@ def main() -> int:
             json.dumps(state, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8"
         )
 
+    write_dashboard(args.output, args.username)
     print(f"Relatório atualizado: {report_path}")
     return 0
 
