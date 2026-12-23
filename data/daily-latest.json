@@ -16,6 +16,13 @@
       "number": 2,
       "repo": "AnglusBR/github-neerg",
       "type": "PullRequestEvent"
+    },
+    {
+      "action": "forked",
+      "created_at": "2026-12-23T13:13:01Z",
+      "id": "24579070550",
+      "repo": "21ar/open-ui",
+      "type": "ForkEvent"
     }
   ],
   "period": "daily",
