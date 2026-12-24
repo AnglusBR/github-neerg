@@ -54,10 +54,10 @@ O painel usa apenas os snapshots públicos do monitor e não representa o calend
 - resume pushes, pull requests, issues, revisões e releases por repositório;
 - executa testes antes de publicar qualquer relatório;
 - usa GitHub Models, quando disponível, para sugerir próximos passos técnicos;
-- grava uma nova versão somente quando os dados de entrada realmente mudam;
-- identifica toda alteração automática como `github-actions[bot]`.
+- atualiza os relatórios de eventos quando os dados de entrada mudam;
+- registra cada execução concluída do monitor, com resultado dos testes e link verificável do GitHub Actions em `reports/runs/`.
 
-O projeto não cria commits vazios, não falsifica autoria e não inventa atividade. A API de eventos pode apresentar atraso de até algumas horas, portanto os relatórios são atualizados várias vezes ao dia e permanecem idempotentes quando não há eventos novos.
+O projeto registra atividade observada e execuções automatizadas reais, sem criar eventos ou commits vazios. A API de eventos pode apresentar atraso de até algumas horas; os relatórios de eventos permanecem idempotentes quando não há dados novos, independentemente do registro operacional das execuções.
 
 ## Execução local
 
@@ -79,7 +79,7 @@ python -m github_neerg.cli \
 
 ## Automação
 
-O workflow `engineering-monitor.yml` roda cinco vezes por dia, todos os dias. Aos domingos também produz um relatório semanal. Relatórios, snapshots e painel só são enviados quando o conteúdo mudou. O painel usa os mesmos dados e a mesma execução, sem outro workflow ou consulta à API.
+O workflow `engineering-monitor.yml` roda cinco vezes por dia, todos os dias. Aos domingos também produz um relatório semanal. Relatórios, snapshots e painel são atualizados quando o conteúdo muda. Cada execução bem-sucedida também gera um registro operacional único, com o identificador da execução, competência diária/semanal, commit de origem e link para os testes. Não há aumento na frequência da automação nem um segundo workflow.
 
-Os commits automáticos usam a identidade oficial do bot do GitHub e não são apresentados como trabalho manual do proprietário.
+Os commits das execuções são delegados pela conta AnglusBR e identificados como `AnglusBR (NEERG automation)`, com `github-actions[bot]` como committer. Eles registram trabalho automatizado do projeto, não trabalho manual do proprietário. A intensidade do calendário de contribuições é definida pelo GitHub.
 
