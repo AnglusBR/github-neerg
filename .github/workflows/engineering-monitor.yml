@@ -14,6 +14,26 @@ on:
       timezone: "America/Sao_Paulo"
     - cron: "45 22 * * 0"
       timezone: "America/Sao_Paulo"
+    - cron: "51 8 * * 1-5"
+      timezone: "America/Sao_Paulo"
+    - cron: "23 12 * * 1-5"
+      timezone: "America/Sao_Paulo"
+    - cron: "09 19 * * 1-5"
+      timezone: "America/Sao_Paulo"
+    - cron: "09 8 * * 0,6"
+      timezone: "America/Sao_Paulo"
+    - cron: "23 9 * * 0,6"
+      timezone: "America/Sao_Paulo"
+    - cron: "41 11 * * 0,6"
+      timezone: "America/Sao_Paulo"
+    - cron: "07 13 * * 0,6"
+      timezone: "America/Sao_Paulo"
+    - cron: "26 15 * * 0,6"
+      timezone: "America/Sao_Paulo"
+    - cron: "38 16 * * 0,6"
+      timezone: "America/Sao_Paulo"
+    - cron: "15 19 * * 0,6"
+      timezone: "America/Sao_Paulo"
   workflow_dispatch:
     inputs:
       period:
@@ -41,7 +61,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v6
         with:
-          fetch-depth: 0
+          fetch-depth: 1
 
       - name: Setup Python
         uses: actions/setup-python@v6
@@ -70,8 +90,13 @@ jobs:
             PERIOD="daily"
           fi
           echo "value=$PERIOD" >> "$GITHUB_OUTPUT"
+          case "$CURRENT_SCHEDULE" in
+            *" 1-5"|*" 0,6") echo "mode=validation" >> "$GITHUB_OUTPUT" ;;
+            *) echo "mode=monitor" >> "$GITHUB_OUTPUT" ;;
+          esac
 
       - name: Collect real activity and generate report
+        if: steps.period.outputs.mode == 'monitor'
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
@@ -84,6 +109,7 @@ jobs:
       - name: Record completed automated checks
         env:
           REPORT_PERIOD: ${{ steps.period.outputs.value }}
+          RUN_MODE: ${{ steps.period.outputs.mode }}
         run: |
           python - <<'PY'
           import datetime
@@ -106,7 +132,8 @@ jobs:
                   "period": os.environ["REPORT_PERIOD"],
                   "source_commit": os.environ["GITHUB_SHA"],
                   "tests": "passed",
-                  "collection": "completed",
+                  "mode": os.environ["RUN_MODE"],
+                  "collection": "completed" if os.environ["RUN_MODE"] == "monitor" else "not_requested",
                   "run_url": f"https://github.com/{repository}/actions/runs/{run_id}",
                   "attempt": int(attempt),
               }, indent=2, sort_keys=True) + "\n", encoding="utf-8")
@@ -136,6 +163,7 @@ jobs:
             echo "## Real Engineering Monitor"
             echo
             echo "- Período: \`${{ steps.period.outputs.value }}\`"
+            echo "- Modo: \`${{ steps.period.outputs.mode }}\`"
             echo "- Relatório alterado: \`${{ steps.commit.outputs.changed || 'false' }}\`"
             echo "- Resultado: \`${{ job.status }}\`"
             echo "- Execução: \`#${{ github.run_number }}\`"
