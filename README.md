@@ -79,7 +79,7 @@ python -m github_neerg.cli \
 
 ## Automação
 
-O workflow `engineering-monitor.yml` roda cinco vezes por dia, todos os dias. Aos domingos também produz um relatório semanal. Relatórios, snapshots e painel são atualizados quando o conteúdo muda. Cada execução bem-sucedida também gera um registro operacional único, com o identificador da execução, competência diária/semanal, commit de origem e link para os testes. Não há aumento na frequência da automação nem um segundo workflow.
+O workflow `engineering-monitor.yml` faz cinco coletas completas por dia, todos os dias, e um relatório semanal aos domingos. Além disso, roda três verificações automatizadas de testes por dia útil e sete por sábado ou domingo, sem chamada adicional de IA. São oito execuções ao dia de segunda a sexta, doze aos sábados e domingos, mais a revisão semanal do domingo. Relatórios, snapshots e painel são atualizados quando o conteúdo muda. Cada execução bem-sucedida também gera um registro operacional único, com o identificador da execução, competência diária/semanal, commit de origem e link para os testes. As verificações adicionais executam os testes reais e registram seu resultado, sem coletar novamente os eventos e sem chamar o serviço de IA. Não há outro workflow.
 
 Os commits das execuções são delegados pela conta AnglusBR e identificados como `AnglusBR (NEERG automation)`, com `github-actions[bot]` como committer. Eles registram trabalho automatizado do projeto, não trabalho manual do proprietário. A intensidade do calendário de contribuições é definida pelo GitHub.
 
