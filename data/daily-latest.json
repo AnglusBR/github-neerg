@@ -2,13 +2,6 @@
   "date": "2026-12-24",
   "events": [
     {
-      "action": "forked",
-      "created_at": "2026-12-23T13:13:01Z",
-      "id": "24579070550",
-      "repo": "21ar/open-ui",
-      "type": "ForkEvent"
-    },
-    {
       "action": "opened",
       "created_at": "2026-12-24T00:19:01Z",
       "id": "24659915378",

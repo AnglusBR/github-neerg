@@ -11,7 +11,7 @@
 | Indicador | Último recorte diário (24h) | Último recorte semanal (7 dias) |
 | :-- | --: | --: |
 | Data do snapshot | 24/12/2026 | 21/12/2026 |
-| Eventos públicos (total) | 5 | 0 |
+| Eventos públicos (total) | 4 | 0 |
 | Pushes | 0 | 0 |
 | Pull requests | 4 | 0 |
 | Issues | 0 | 0 |
