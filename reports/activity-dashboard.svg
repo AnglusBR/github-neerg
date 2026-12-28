@@ -21,14 +21,14 @@
 <text x="391" y="273" text-anchor="end" fill="#f0f6fc" font-size="12" font-weight="600">0</text>
 <rect x="432" y="77" width="382" height="213" rx="12" fill="#161b22" stroke="#30363d"/>
 <text x="449" y="104" fill="#79c0ff" font-size="13" font-weight="600">ÚLTIMO RECORTE SEMANAL · 7 dias</text>
-<text x="449" y="128" fill="#9da7b3" font-size="12">21/12/2026</text>
-<text x="449" y="169" fill="#3fb950" font-size="32" font-weight="700">0</text>
+<text x="449" y="128" fill="#9da7b3" font-size="12">28/12/2026</text>
+<text x="449" y="169" fill="#3fb950" font-size="32" font-weight="700">13</text>
 <text x="503" y="168" fill="#f0f6fc" font-size="13">eventos públicos</text>
 <path d="M449 186h348" stroke="#30363d"/>
 <text x="449" y="205" fill="#c9d1d9" font-size="12">Pushes</text>
-<text x="797" y="205" text-anchor="end" fill="#f0f6fc" font-size="12" font-weight="600">0</text>
+<text x="797" y="205" text-anchor="end" fill="#f0f6fc" font-size="12" font-weight="600">5</text>
 <text x="449" y="222" fill="#c9d1d9" font-size="12">Pull requests</text>
-<text x="797" y="222" text-anchor="end" fill="#f0f6fc" font-size="12" font-weight="600">0</text>
+<text x="797" y="222" text-anchor="end" fill="#f0f6fc" font-size="12" font-weight="600">6</text>
 <text x="449" y="239" fill="#c9d1d9" font-size="12">Issues</text>
 <text x="797" y="239" text-anchor="end" fill="#f0f6fc" font-size="12" font-weight="600">0</text>
 <text x="449" y="256" fill="#c9d1d9" font-size="12">Revisões</text>
