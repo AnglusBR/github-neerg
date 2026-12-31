@@ -10,7 +10,7 @@
 
 | Indicador | Último recorte diário (24h) | Último recorte semanal (7 dias) |
 | :-- | --: | --: |
-| Data do snapshot | 30/12/2026 | 28/12/2026 |
+| Data do snapshot | 31/12/2026 | 28/12/2026 |
 | Eventos públicos (total) | 0 | 13 |
 | Pushes | 0 | 5 |
 | Pull requests | 0 | 6 |
@@ -20,7 +20,7 @@
 
 ## Evidências
 
-- Diário: [snapshot JSON](../data/daily-latest.json) · [relatório de 30/12/2026](daily/2026-12-30.md).
+- Diário: [snapshot JSON](../data/daily-latest.json) · [relatório de 31/12/2026](daily/2026-12-31.md).
 - Semanal: [snapshot JSON](../data/weekly-latest.json) · [relatório de 28/12/2026](weekly/2026-12-28.md).
 
 ## Como ler
